@@ -3,7 +3,7 @@ A API se baseia em requisições RPC (implementação básica).
 Existem diversas funções que podem ser chamadas através de requisições HTTP.  
 
 ## Funções/Arquivos
-* cadastrarUsuario.php
+* [cadastrarUsuario.php](https://github.com/jvhti/agendaTelefonica/wiki/API:-cadastrarUsuario.php)
 * cadastrarContato.php
 * listarContato.php
 * excluirContato.php
