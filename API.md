@@ -7,7 +7,7 @@ Existem diversas funções que podem ser chamadas através de requisições HTTP
 * cadastrarContato.php
 * listarContato.php
 * excluirContato.php
-* login.php
+* [login.php](https://github.com/jvhti/agendaTelefonica/wiki/API:-Login.php)
 * logout.php
 
 As funções retornam JSON's estruturados da seguinte forma:  
