@@ -1,8 +1,8 @@
 # API: cadastrarContato.php
 
 Está função da API requer os seguintes valores pelo metodo **POST**:   
-* Nome [_name_]   
-* Sobrenome [_name_]   
+* Nome [_nome_]   
+* Sobrenome [_sobrenome_]   
 * E-mail [_email_]   
 * Telefones [_telefones_]   
 * Estado [_estado_]   
