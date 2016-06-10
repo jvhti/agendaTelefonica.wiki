@@ -3,6 +3,7 @@
 Está função da API requer os seguintes valores pelo metodo **POST**:   
 * Nome [_nome_]   
 * Sobrenome [_sobrenome_]   
+* Foto [_foto_]   
 * E-mail [_email_]   
 * Telefones [_telefones_]   
 * Estado [_estado_]   
