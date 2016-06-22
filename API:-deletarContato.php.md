@@ -9,7 +9,7 @@ A função irá retornar, no formato padrão, os seguintes valores:
 * 0 - Cadastrado com sucesso   
 * 1 - Erro MySQL   
 * 2 - Usuário não logado   
-* 3 - O contato não é do usuário.
+* 3 - O contato não existe ou não é do usuário.
 * 4 - ID do contato não enviado.
 
    
